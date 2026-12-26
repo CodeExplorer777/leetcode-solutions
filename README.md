@@ -64,7 +64,7 @@ Example:
 | Difficulty | Solved |
 | ---------- | ------ |
 | Easy       | 13     |
-| Medium     |  7     |
+| Medium     |  8     |
 | Hard       |  5     |
 
 *(Updated regularly)*

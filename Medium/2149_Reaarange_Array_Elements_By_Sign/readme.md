@@ -26,7 +26,7 @@ Maintain two pointers:
 ### 1. Initialize the Pointers
 
 ```text
-pos = 0
+pos = 0 
 neg = 1
 ```
 
